@@ -15,6 +15,7 @@ export const WINDOW_META_LIST: WindowMeta[] = [
   { id: 'win-astroupscaler', title: 'Astro.Upscaler • AI Image Upscaler', shortTitle: 'Astro.Upscaler', accentColor: '#10B981', defaultWidth: 900, defaultHeight: 620, resizable: true },
   { id: 'win-biohub', title: 'BioHub • Creator Links & Bio', shortTitle: 'BioHub', accentColor: '#EC4899', defaultWidth: 880, defaultHeight: 600, resizable: true },
   { id: 'win-inkra', title: 'Inkra • Creative Digital Studio', shortTitle: 'Inkra', accentColor: '#D946EF', defaultWidth: 880, defaultHeight: 600, resizable: true },
+  { id: 'win-polycarbonate', title: 'Polycarbonate • Interactive 3D CD Jewel Case', shortTitle: 'Polycarbonate', accentColor: '#67E8F9', defaultWidth: 900, defaultHeight: 640, resizable: true },
   { id: 'win-notes', title: 'Astro.Notes • Notebook & Glossary', shortTitle: 'Notes', accentColor: '#818CF8', defaultWidth: 780, defaultHeight: 540, resizable: true },
   { id: 'win-draw', title: 'Studio Paint • Astro.Paint', shortTitle: 'Paint', accentColor: '#FACC15', defaultWidth: 780, defaultHeight: 560, resizable: true },
   { id: 'win-terminal', title: 'Astro Console - bash v2.5', shortTitle: 'Terminal', accentColor: '#34D399', defaultWidth: 620, defaultHeight: 440, resizable: true },
@@ -40,6 +41,7 @@ export const ICON_ORDER: Array<{
 }> = [
   { id: 'icon-win-astroverse', winId: 'win-astroverse', defaultName: 'Astro.Verse' },
   { id: 'icon-win-cardgram', winId: 'win-cardgram', defaultName: 'CardGram' },
+  { id: 'icon-win-polycarbonate', winId: 'win-polycarbonate', defaultName: 'Polycarbonate' },
   {
     id: 'icon-folder-studio',
     winId: 'win-astrostudio',
@@ -81,6 +83,7 @@ export const DEFAULT_ADMIN_CONFIG: AdminConfig = {
     icons: {
       'icon-win-astroverse': { name: 'Astro.Verse', visible: true },
       'icon-win-cardgram': { name: 'CardGram', visible: true },
+      'icon-win-polycarbonate': { name: 'Polycarbonate', visible: true },
       'icon-folder-studio': { name: 'Astro Tools', visible: true },
       'icon-win-notes': { name: 'Notes', visible: true },
       'icon-win-draw': { name: 'Paint', visible: true },
@@ -98,6 +101,7 @@ export const DEFAULT_ADMIN_CONFIG: AdminConfig = {
     'win-astroupscaler': { title: 'Astro.Upscaler • AI Image Upscaler', width: 900, height: 620 },
     'win-biohub': { title: 'BioHub • Creator Links & Bio', width: 880, height: 600 },
     'win-inkra': { title: 'Inkra • Creative Digital Studio', width: 880, height: 600 },
+    'win-polycarbonate': { title: 'Polycarbonate • Interactive 3D CD Jewel Case', width: 900, height: 640 },
     'win-notes': { title: 'Astro.Notes • Notebook & Glossary', width: 780, height: 540 },
     'win-draw': { title: 'Studio Paint • Astro.Paint', width: 780, height: 560 },
     'win-terminal': { title: 'Astro Console - bash v2.5', width: 620, height: 440 },

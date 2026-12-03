@@ -49,6 +49,7 @@ import { AstroUpscalerApp } from './components/apps/AstroUpscalerApp';
 import { BioHubApp } from './components/apps/BioHubApp';
 import { CardGramApp } from './components/apps/CardGramApp';
 import { InkraApp } from './components/apps/InkraApp';
+import { PolycarbonateApp } from './components/apps/PolycarbonateApp';
 import { IconManagerApp } from './components/apps/IconManagerApp';
 import { YouTubeApp } from './components/apps/YouTubeApp';
 import { AdminPanelApp } from './components/apps/AdminPanelApp';
@@ -189,7 +190,7 @@ function createInitialWindows(): Record<WindowId, WindowRuntimeState> {
     const y = Math.max(14, Math.round((vh - 56 - h) / 2) + (idx % 3) * 14 - 14);
     const isAstroVerse = meta.id === 'win-astroverse';
     const startsMaximized =
-      meta.id === 'win-pressmark' || meta.id === 'win-astrochess' || meta.id === 'win-astrostudio' || meta.id === 'win-astroupscaler' || meta.id === 'win-biohub' || meta.id === 'win-cardgram' || meta.id === 'win-inkra';
+      meta.id === 'win-pressmark' || meta.id === 'win-astrochess' || meta.id === 'win-astrostudio' || meta.id === 'win-astroupscaler' || meta.id === 'win-biohub' || meta.id === 'win-cardgram' || meta.id === 'win-inkra' || meta.id === 'win-polycarbonate';
 
     result[meta.id] = {
       id: meta.id,
@@ -1410,6 +1411,7 @@ export default function App() {
               {win.id === 'win-biohub' && <BioHubApp />}
               {win.id === 'win-cardgram' && <CardGramApp />}
               {win.id === 'win-inkra' && <InkraApp />}
+              {win.id === 'win-polycarbonate' && <PolycarbonateApp />}
               {win.id === 'win-youtube' && <YouTubeApp />}
               {win.id === 'win-icon-manager' && (
                 <IconManagerApp

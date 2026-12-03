@@ -13,6 +13,7 @@ export type WindowId =
   | 'win-biohub'
   | 'win-cardgram'
   | 'win-inkra'
+  | 'win-polycarbonate'
   | 'win-icon-manager'
   | 'win-youtube'
   | 'win-admin';

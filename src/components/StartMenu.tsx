@@ -150,6 +150,20 @@ export const StartMenu: React.FC<StartMenuProps> = ({
           </button>
 
           <button
+            onClick={() => launch(() => onOpenWindow('win-polycarbonate'))}
+            className="p-2 rounded-2xl bg-white/8 hover:bg-white/15 border border-white/10 hover:border-cyan-300/50 flex flex-col items-center justify-center gap-1.5 text-center transition-all active:scale-95 shadow-sm"
+          >
+            <div className="w-7 h-7 rounded-lg bg-gradient-to-tr from-cyan-500/25 via-fuchsia-500/20 to-indigo-500/25 text-cyan-200 flex items-center justify-center">
+              <svg className="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={2}>
+                <circle cx="12" cy="12" r="8" />
+                <circle cx="12" cy="12" r="2" />
+                <path d="M12 4v3M12 17v3M4 12h3M17 12h3" strokeLinecap="round" opacity="0.6" />
+              </svg>
+            </div>
+            <span className="text-[11px] font-mono font-bold text-white whitespace-nowrap">Polycarbonate</span>
+          </button>
+
+          <button
             onClick={() => launch(() => onOpenWindow('win-notes'))}
             className="p-2 rounded-2xl bg-white/8 hover:bg-white/15 border border-white/10 hover:border-indigo-500/50 flex flex-col items-center justify-center gap-1.5 text-center transition-all active:scale-95 shadow-sm"
           >

@@ -21,7 +21,7 @@
 
 <br/>
 
-[**🚀 Open the.astro.os**](https://theastrobruh.github.io/the.astro.os/) · [**🎴 CardGram**](https://theastrobruh.github.io/CardGram/) · [**🖨️ Inkra**](https://theastrobruh.github.io/Inkra/) · [**☕ Support the Project**](https://ko-fi.com/theastrobruh)
+[**🚀 Open the.astro.os**](https://theastrobruh.github.io/the.astro.os/) · [**🎴 CardGram**](https://theastrobruh.github.io/CardGram/) · [**🖨️ Inkra**](https://theastrobruh.github.io/Inkra/) · [**💿 Polycarbonate**](https://theastrobruh.github.io/Polycarbonate/) · [**☕ Support the Project**](https://ko-fi.com/theastrobruh)
 
 </div>
 
@@ -89,7 +89,7 @@
       Procedural Audio Tray                         Reel / Video Export
 ```
 
-- **the.astro.os** funciona como el **sistema operativo anfitrión**: alberga el escritorio, las físicas interactivas, los widgets y corre tanto a **CardGram**, **Inkra**, **Pressmark** y **Astro.Verse** dentro de sus propias ventanas multitask.
+- **the.astro.os** funciona como el **sistema operativo anfitrión**: alberga el escritorio, las físicas interactivas, los widgets y corre tanto a **CardGram**, **Inkra**, **Polycarbonate**, **Pressmark** y **Astro.Verse** dentro de sus propias ventanas multitask.
 - **CardGram** es el **estudio 3D coleccionable**: el taller de renderizado de cartas holográficas, forja de cromos y comunidad de coleccionistas digitales.
 
 ---
@@ -104,6 +104,7 @@ Cada aplicación se ejecuta como un proceso aislado con capa `z-index` gestionad
 | **CardGram** | 🎴 Coleccionable | Acceso directo integrado al estudio 3D y showcase de cartas holográficas de nuestro proyecto hermano. |
 | **Pressmark** | 📰 Publicación | Lector y gestor de artículos espaciales, blogs y notas de prensa editorial. |
 | **Inkra** | 🖋️ Editor Creativo | Entorno de redacción y maquetación visual libre de distracciones. |
+| **Polycarbonate** | 💿 Experiencia 3D | Caja de CD interactiva en WebGL con plástico policarbonato refractivo, disco iridiscente, bisagra y librito personalizables. |
 | **Notes** | 📝 Utilidad | Libreta de notas rápidas, glosario astronómico y persistencia local en almacenamiento web. |
 | **Paint** | 🎨 Creatividad | Lienzo de dibujo y diseño con paleta de colores, pinceles reactivos y exportación de bocetos. |
 | **Terminal** | 💻 Sistema | Intérprete interactivo bash con comandos utilitarios, telemetría y diagnósticos del OS. |
@@ -208,6 +209,7 @@ the.astro.os/
 │   │   │   ├── MusicApp.tsx
 │   │   │   ├── NotesApp.tsx
 │   │   │   ├── PaintApp.tsx
+│   │   │   ├── PolycarbonateApp.tsx
 │   │   │   ├── PressmarkApp.tsx
 │   │   │   ├── TerminalApp.tsx
 │   │   │   ├── ThemesApp.tsx

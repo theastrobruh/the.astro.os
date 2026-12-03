@@ -62,7 +62,7 @@ export const TerminalApp: React.FC<TerminalAppProps> = ({
       append('out', '  physics <modo>       tactile | earth | zero-g | static');
       append('out', '  impulse              Dispara un impulso cósmico a los widgets');
       append('out', '  theme <preset>       cyber | sunset | matrix | synth');
-      append('out', '  paint | music | notes | mediaflow | cardgram | pressmark | youtube | admin');
+      append('out', '  paint | music | notes | mediaflow | cardgram | pressmark | polycarbonate | youtube | admin');
       append('out', '  draw                 Activa/desactiva dibujo en el escritorio');
       append('out', '  bio                  Abre Astro.Verse (theAstroBruh)');
       append('out', '  whoami | date | clear');
@@ -118,6 +118,9 @@ export const TerminalApp: React.FC<TerminalAppProps> = ({
     } else if (cmd === 'pressmark') {
       onOpenWindow('win-pressmark');
       append('out', 'Abriendo Pressmark...');
+    } else if (cmd === 'polycarbonate') {
+      onOpenWindow('win-polycarbonate');
+      append('out', 'Abriendo Polycarbonate...');
     } else if (cmd === 'youtube') {
       onOpenWindow('win-youtube');
       append('out', 'Abriendo YouTube Player...');

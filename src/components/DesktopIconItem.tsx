@@ -559,6 +559,42 @@ export function renderDefaultSvg(winId: WindowId) {
           <circle cx="24" cy="16" r="1.4" fill="#FFFFFF" />
         </svg>
       );
+    case 'win-polycarbonate':
+      return (
+        <svg className="w-[60%] h-[60%] group-hover:scale-110 transition-transform duration-300" viewBox="0 0 40 40" fill="none">
+          <defs>
+            <linearGradient id="icoPolyCase" x1="6" y1="7" x2="34" y2="33" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stopColor="#E0F2FE" />
+              <stop offset="45%" stopColor="#67E8F9" />
+              <stop offset="100%" stopColor="#818CF8" />
+            </linearGradient>
+            <linearGradient id="icoPolyDisc" x1="12" y1="11" x2="31" y2="29" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stopColor="#F0ABFC" />
+              <stop offset="30%" stopColor="#67E8F9" />
+              <stop offset="55%" stopColor="#FDE68A" />
+              <stop offset="80%" stopColor="#86EFAC" />
+              <stop offset="100%" stopColor="#93C5FD" />
+            </linearGradient>
+          </defs>
+          {/* Jewel case shell */}
+          <rect x="6.5" y="8" width="27" height="24" rx="4.5" fill="#0B1220" stroke="url(#icoPolyCase)" strokeWidth="2" />
+          {/* Acrylic edge highlights */}
+          <path d="M9.5 11.5V28.5" stroke="#E0F2FE" strokeWidth="1.4" strokeLinecap="round" opacity="0.45" />
+          <path d="M6.5 12V28" stroke="#FFFFFF" strokeWidth="0.8" strokeLinecap="round" opacity="0.35" />
+          {/* Iridescent disc */}
+          <circle cx="22.5" cy="20" r="8.6" fill="url(#icoPolyDisc)" />
+          <circle cx="22.5" cy="20" r="5.9" fill="#0B1220" opacity="0.18" />
+          <circle cx="22.5" cy="20" r="2.1" fill="#0B1220" />
+          <circle cx="22.5" cy="20" r="2.1" stroke="#E0F2FE" strokeWidth="0.6" opacity="0.7" />
+          {/* Refraction glints */}
+          <path d="M17.2 15.4C18.4 14.2 20.1 13.5 21.8 13.5" stroke="#FFFFFF" strokeWidth="1.3" strokeLinecap="round" opacity="0.85" />
+          <path d="M26.8 24.9L28.9 22.8" stroke="#FFFFFF" strokeWidth="1.1" strokeLinecap="round" opacity="0.55" />
+          {/* Booklet corner */}
+          <rect x="25" y="10.5" width="5.5" height="3.4" rx="0.9" fill="#F0ABFC" opacity="0.85" />
+          {/* Sparkle */}
+          <path d="M33 9L33.7 10.8L35.5 11.5L33.7 12.2L33 14L32.3 12.2L30.5 11.5L32.3 10.8L33 9Z" fill="#FFFFFF" />
+        </svg>
+      );
     case 'win-admin':
       return (
         <svg className="w-[58%] h-[58%] group-hover:rotate-45 transition-transform duration-500" viewBox="0 0 40 40" fill="none">

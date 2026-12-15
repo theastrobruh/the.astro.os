@@ -2,6 +2,7 @@
   "name": "the-astro-os",
   "private": true,
   "version": "0.5.0",
+  "license": "PolyForm-Noncommercial-1.0.0",
   "description": "the.astro.os — Sistema operativo web interactivo con motor de físicas rígidas 2D (SAT OBB), widgets GIF arrastrables y aplicaciones integradas.",
   "homepage": "https://theastrobruh.github.io/the.astro.os",
   "repository": {
